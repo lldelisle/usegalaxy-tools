@@ -48,6 +48,7 @@ tools:
   - 1942e86e2ee1
   - 25f3b474ca6f
   - 292eea8defa7
+  - c03be23045b7
   tool_panel_section_id: annotation
   tool_panel_section_label: Annotation
 - name: repeatmodeler
@@ -77,6 +78,7 @@ tools:
   owner: iuc
   revisions:
   - 2babe6d5c561
+  - 4443b4dda2e9
   - 4e70d88adf2f
   - c5a90fa4b8dd
   - cc217867028e
@@ -165,6 +167,7 @@ tools:
 - name: coreprofiler_allele_calling
   owner: iuc
   revisions:
+  - 3835ed53fdc9
   - b781bb77a985
   tool_panel_section_id: annotation
   tool_panel_section_label: Annotation
@@ -172,6 +175,7 @@ tools:
   owner: iuc
   revisions:
   - 854b7c026a7e
+  - afa3ed793282
   tool_panel_section_id: annotation
   tool_panel_section_label: Annotation
 - name: groot
@@ -274,6 +278,7 @@ tools:
   owner: iuc
   revisions:
   - 9b2b122d0415
+  - 9e5894291f21
   tool_panel_section_id: annotation
   tool_panel_section_label: Annotation
 - name: orfipy
