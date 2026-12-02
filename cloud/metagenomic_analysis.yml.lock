@@ -48,6 +48,7 @@ tools:
   revisions:
   - afee33334a63
   - b5a7583b8db0
+  - c942af70a4fc
   tool_panel_section_id: metagenomic_analysis
   tool_panel_section_label: Metagenomic Analysis
 - name: concoct_coverage_table
@@ -77,6 +78,7 @@ tools:
   revisions:
   - 0917b2d6010d
   - 9da9706f7ca9
+  - c16d6bfc7783
   tool_panel_section_id: metagenomic_analysis
   tool_panel_section_label: Metagenomic Analysis
 - name: metabat2
@@ -182,6 +184,7 @@ tools:
   owner: iuc
   revisions:
   - 05d7672c6bed
+  - 231b30eda515
   - 27ac516ba719
   - 5029fd9d572e
   - 738474880da8
