@@ -14,6 +14,7 @@ tools:
   revisions:
   - 19ece8afbaab
   - 30a201c9c310
+  - 950ea24d0079
   tool_panel_section_id: sam_bam
   tool_panel_section_label: SAM/BAM
 - name: samtools_view
@@ -74,6 +75,7 @@ tools:
   revisions:
   - 17b35d23731f
   - e38af83df163
+  - edec46248555
   tool_panel_section_id: sam_bam
   tool_panel_section_label: SAM/BAM
 - name: samtools_phase
@@ -111,6 +113,7 @@ tools:
   owner: iuc
   revisions:
   - 2f395ebff85f
+  - 357ee9afe1f8
   - 68a116f469db
   - 84819580b8a5
   - bc0cc7bfbfe9
@@ -315,5 +318,6 @@ tools:
   - 5854d0da92b4
   - ab04d9a08de8
   - b1a8d09e5a82
+  - c1ddb1298f37
   tool_panel_section_id: sam_bam
   tool_panel_section_label: SAM/BAM
