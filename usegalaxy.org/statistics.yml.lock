@@ -114,6 +114,7 @@ tools:
 - name: heatmap
   owner: ethevenot
   revisions:
+  - 4d29b51a7b8a
   - a17fd6d6ef90
   - b1667c118127
   tool_panel_section_id: statistics
@@ -147,6 +148,7 @@ tools:
 - name: graphembed
   owner: iuc
   revisions:
+  - 9d932a8123f5
   - f28678233baf
   tool_panel_section_id: statistics
   tool_panel_section_label: Statistics
@@ -175,6 +177,7 @@ tools:
   owner: iuc
   revisions:
   - 4e73ea176c34
+  - a22d7edf60a2
   tool_panel_section_id: statistics
   tool_panel_section_label: Statistics
 - name: anova
@@ -204,6 +207,7 @@ tools:
   - 29200ecec39d
   - 42b513bed40b
   - 4efac966af2a
+  - 5118ae177119
   - 602b5fb7ef09
   - 6d1a9fae57eb
   - 923fba89da05
