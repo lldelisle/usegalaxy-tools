@@ -28,6 +28,7 @@ tools:
   - 771554c05a0b
   - 7bbc3fad1d3b
   - 898b67846b47
+  - 9770a4dcedcc
   - b9aaed85cbd1
   - d94aff5ee623
   - dfa082f84068
@@ -43,7 +44,9 @@ tools:
   - 371299578b8e
   - 3d93dd18d9f8
   - 3dd49be3f7d3
+  - 5275ba5e44ee
   - 5e33b465d8d5
+  - 66e6787bdab8
   - 75c93c70d094
   - 862943c10425
   - 94b6bea727ae
@@ -102,6 +105,7 @@ tools:
   - 02befcb391f5
   - 1ee282794de3
   - 654b3a274ed5
+  - dbd2e239117c
   tool_panel_section_id: fastq_quality_control
   tool_panel_section_label: FASTQ Quality Control
 - name: fastqe
