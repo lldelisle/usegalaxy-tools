@@ -116,6 +116,7 @@ tools:
   owner: iuc
   revisions:
   - 602de62d995b
+  - 8f51a7500540
   - ef2ad746b589
   tool_panel_section_id: rna_seq
   tool_panel_section_label: RNA-seq
