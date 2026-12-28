@@ -34,6 +34,7 @@ tools:
   - 05f9e54d7e81
   - 2275d0688bca
   - 2a1ad8a533dc
+  - 546e0a78ed9c
   - 6a3a025714d3
   - 6c363db8c702
   - 8fe98f7094de
@@ -116,6 +117,7 @@ tools:
   owner: iuc
   revisions:
   - 602de62d995b
+  - 8f51a7500540
   - ef2ad746b589
   tool_panel_section_id: rna_seq
   tool_panel_section_label: RNA-seq
